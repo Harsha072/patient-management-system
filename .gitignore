@@ -1,0 +1,17 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output
+target/
+build/
+
+# Maven wrapper jar (the properties file is fine to commit)
+.mvn/wrapper/maven-wrapper.jar
